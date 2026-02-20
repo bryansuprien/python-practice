@@ -1,0 +1,3 @@
+courses = ['Art', 'Calculus', 'APUSH', 'English', 'Physics', 'Gym', 'CompSci']
+
+courses.append('Lunch')
